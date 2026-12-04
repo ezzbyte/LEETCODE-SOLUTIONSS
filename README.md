@@ -197,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/3498-reverse-degree-of-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Trie
 |  |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/0455-assign-cookies) |
 | [0821-shortest-distance-to-a-character](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/0821-shortest-distance-to-a-character) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3884-first-matching-character-from-both-ends](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
