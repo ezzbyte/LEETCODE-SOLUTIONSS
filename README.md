@@ -250,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -474,4 +475,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/noceur06/LEETCODE-SOLUTIONSS/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
